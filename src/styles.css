@@ -1,0 +1,101 @@
+@font-face{
+    font-family: 'MainTextFont';
+    src: url("zalando.ttf");
+    font-weight: normal;
+}
+@font-face{
+    font-family: 'MainTextFont';
+    src: url("zalando.ttf");
+    font-weight: 700;
+}
+*{
+    padding: 0;
+    margin: 0;
+    line-height: 1.5;
+    box-sizing: border-box;
+}
+body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("ruslan-bardash-8MhejqEghLk-unsplash.jpg");
+    font-family: 'MainTextFont';
+    font-size: 16px;
+    color: white;
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+nav{
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+}
+button{
+    font-family: inherit;
+    background: none;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 1.5rem;
+    opacity: 0.8;
+}
+button:hover {
+    transform: translateY(-3px);
+  }
+  
+button::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background-color: #A6A6A6;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.3s ease;
+  }
+  
+button:hover::before {
+    transform: scaleY(1);
+  }
+.title{
+    font-size: 2rem;
+    padding: 1em;
+}
+.bio{
+    max-width: 70ch;
+    padding: 1em;
+}
+img{
+    max-height: 300px;
+}
+.images{
+    padding: 1em;
+    display: flex;
+    justify-content: space-around
+}
+.appetizers{
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    
+}
+.main-dishes{
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+span{
+    font-weight: 700;
+}
+h1{
+    padding: 0.5em;
+}
+ul{
+    padding: 1em;
+    list-style: none;
+}
